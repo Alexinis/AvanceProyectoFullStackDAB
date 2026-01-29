@@ -1,0 +1,117 @@
+/* ===== RESET BÁSICO ===== */
+* {
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+
+/* ===== HEADER ===== */
+header {
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin: 0;
+}
+
+/* ===== FORMULARIO ===== */
+.form {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* ===== BOTONES DEL FORM ===== */
+.form-actions {
+  grid-column: span 4;
+  display: flex;
+  gap: 12px;
+}
+
+.form-actions button {
+  flex: 1;
+}
+
+/* ===== BOTONES GENERALES ===== */
+button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  background: #f8fafc;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* ===== LISTA DE GUITARRAS ===== */
+#guitars {
+  display: grid;
+  gap: 20px;
+}
+
+/* ===== TARJETA DE GUITARRA ===== */
+.guitar {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+/* ===== TEXTO DE GUITARRA ===== */
+.guitar b {
+  font-size: 18px;
+}
+
+.guitar small {
+  color: #9ca3af;
+}
+
+/* ===== ACCIONES ===== */
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+.actions .delete {
+  background: #ef4444;
+  color: white;
+}
+
+/* ===== LOGOUT ===== */
+.logout-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 8px 14px;
+  font-size: 12px;
+  border-radius: 999px;
+  background: #ef4444;
+  color: white;
+}
